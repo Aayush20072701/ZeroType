@@ -1,0 +1,496 @@
+ZEROTYPE TECHNICAL NOTES
+========================
+
+1. PROJECT PURPOSE
+ZeroType is a student-first local planner that converts natural language into structured planner actions such as:
+- add task
+- view tasks
+- mark complete
+- delete task
+- add note
+- set reminder
+- suggest next action
+- morning briefing
+
+
+2. MAIN FILES AND WHY THEY EXIST
+
+2.1 [generate_data.py](f:/ZeroType/generate_data.py)
+Why used:
+- to create the fine-tuning dataset
+- to generate `train.jsonl` and `val.jsonl`
+
+What it does:
+- defines planner command examples
+- defines expected structured outputs
+- shuffles them
+- splits into training and validation sets
+- writes JSONL files
+
+Why important:
+- the model needs task-specific examples to learn planner-style intent extraction
+
+
+2.2 [finetune_oumi.py](f:/ZeroType/finetune_oumi.py)
+Why used:
+- to document the fine-tuning approach
+- to provide both Oumi config and Python-based fallback training code
+
+What it does:
+- contains a YAML config template for Oumi
+- contains a Python fine-tuning alternative
+- explains LoRA and model training concepts
+
+Why important:
+- gives a reproducible ML training story
+
+
+2.3 [pipeline.py](f:/ZeroType/pipeline.py)
+Why used:
+- this is the core backend logic
+
+What it contains:
+- SQLite task and note storage
+- task filtering logic
+- deadline normalization
+- fallback intent parsing
+- optional Qwen + adapter loading
+- suggestion and morning briefing behavior
+
+Why important:
+- this file is the brain of the application
+
+
+2.4 [app.py](f:/ZeroType/app.py)
+Why used:
+- this is the web interface
+
+What it does:
+- serves the UI with Flask
+- handles commands from browser
+- shows tasks, notes, reminders, completed history
+- supports voice input and typed input
+- exposes reset and dashboard routes
+
+Why important:
+- this is what judges see and interact with
+
+
+2.5 [train.jsonl](f:/ZeroType/train.jsonl)
+Why used:
+- training split for model fine-tuning
+
+
+2.6 [val.jsonl](f:/ZeroType/val.jsonl)
+Why used:
+- validation split for model fine-tuning
+
+
+2.7 [zerotype-adapter](f:/ZeroType/zerotype-adapter)
+Why used:
+- stores the LoRA adapter trained in Colab
+
+Important files inside:
+- `adapter_config.json`
+- `adapter_model.safetensors`
+- tokenizer files
+
+Why important:
+- this proves the ML layer was trained
+
+
+2.8 [zerotype.db](f:/ZeroType/zerotype.db)
+Why used:
+- local SQLite database file
+
+What it stores:
+- tasks
+- notes
+
+Why important:
+- keeps the project local-first and simple to run
+
+
+3. TECHNOLOGIES USED AND WHY
+
+3.1 Python
+Why used:
+- main backend language
+- easy integration with ML, web, and database tools
+
+
+3.2 Flask
+Why used:
+- lightweight web framework
+- enough for a local demo app
+- easy route handling
+
+Routes used in the app:
+- `/`
+- `/dashboard`
+- `/tasks`
+- `/command`
+- `/reset`
+
+Why Flask instead of a heavier framework:
+- faster to build
+- easier to explain
+- ideal for hackathon prototypes
+
+
+3.3 SQLite
+Why used:
+- local file-based database
+- no separate server setup needed
+- simple and reliable
+
+Why SQLite is good here:
+- easy local storage
+- portable
+- low complexity
+- works well for planner/task data
+
+Tables used:
+- `tasks`
+- `notes`
+
+
+3.4 dateparser
+Why used:
+- to convert natural time phrases into machine-readable dates
+
+Examples:
+- `Friday 11 PM`
+- `tomorrow evening`
+- `today 3 PM`
+
+Why important:
+- users speak naturally, not in strict date format
+
+
+3.5 openai-whisper
+Why used:
+- for local speech-to-text in the backend pipeline
+
+Important note:
+- the hackathon web demo mainly uses browser speech recognition for reliability
+- Whisper is still part of the architecture and backend design
+
+Why included:
+- to support the offline/local speech processing architecture
+
+
+3.6 pyttsx3
+Why used:
+- offline text-to-speech in the backend pipeline
+
+Important note:
+- the browser demo may use browser speech synthesis for smoother live behavior
+- pyttsx3 remains part of the local voice architecture
+
+
+3.7 transformers
+Why used:
+- to load and run the Qwen base model
+- to tokenize text
+- to generate output
+
+Why important:
+- standard Hugging Face model interface
+
+
+3.8 peft
+Why used:
+- to load LoRA adapters
+- to support parameter-efficient fine-tuning
+
+PEFT means:
+- Parameter-Efficient Fine-Tuning
+
+Why important:
+- training full large models is expensive
+- LoRA adapters are much lighter
+
+
+3.9 torch
+Why used:
+- model execution
+- tensor operations
+- inference
+- training support
+
+
+3.10 Qwen/Qwen2.5-3B-Instruct
+Why used:
+- base language model for planner intent extraction
+
+Why this model:
+- strong instruction-following model
+- good enough scale for intent extraction and short assistant behavior
+
+Important limitation:
+- heavy for low-resource local hardware
+- that is why fallback mode is used in the live demo
+
+
+3.11 LoRA
+Why used:
+- lightweight fine-tuning method
+
+What it does:
+- trains small adapter layers instead of the full model
+
+Why used here:
+- practical for hackathon ML
+- faster and cheaper
+- easier to save and reuse
+
+
+3.12 Colab
+Why used:
+- to train the adapter on cloud GPU
+
+Why not local training:
+- local GPU and hardware were too limited for smooth training
+
+Why Colab matters:
+- lets you tell a real ML story
+- keeps training practical within hackathon time
+
+
+4. DATASET NOTES
+
+4.1 Dataset Files
+- [train.jsonl](f:/ZeroType/train.jsonl)
+- [val.jsonl](f:/ZeroType/val.jsonl)
+
+Current split:
+- training examples: 38
+- validation examples: 5
+
+
+4.2 Dataset Format
+Each line is one JSON object.
+
+General structure:
+{
+  "input": "...",
+  "output": "..."
+}
+
+This is JSONL format:
+- one JSON object per line
+- easy for training pipelines
+
+
+4.3 Dataset Attributes
+
+Attribute 1: `input`
+What it is:
+- the natural language command or planner context
+
+Examples:
+- `Add task submit ML report by Friday 11pm`
+- `What are my tasks for today?`
+- `Quick note — professor said exam will focus on chapter 5`
+
+
+Attribute 2: `output`
+What it is:
+- a JSON string representing the structured expected response
+
+Examples:
+- `{"intent": "add_task", "task": "Submit ML report", "deadline": "Friday 11PM", "category": "academic"}`
+- `{"intent": "view_tasks", "filter": "today"}`
+
+Why stored as a string:
+- because the model is trained to generate text
+- that text is then parsed back into structured JSON
+
+
+4.4 Dataset Intent Types
+Your dataset includes these main intent categories:
+- `add_task`
+- `view_tasks`
+- `mark_complete`
+- `delete_task`
+- `add_note`
+- `set_reminder`
+- `suggest`
+
+Runtime app also supports:
+- `morning_briefing`
+
+
+4.5 Dataset Example Types
+
+A. Task creation examples
+Used to teach:
+- extracting task names
+- extracting deadlines
+- extracting categories
+
+B. Task viewing examples
+Used to teach:
+- filters like today, academic, all, urgent, tomorrow, this_week
+
+C. Completion examples
+Used to teach:
+- identifying which task should be marked complete
+
+D. Delete examples
+Used to teach:
+- removing tasks by natural language request
+
+E. Note examples
+Used to teach:
+- storing free-form notes
+
+F. Reminder examples
+Used to teach:
+- reminder-style natural commands
+
+G. Suggestion examples
+Used to teach:
+- next-step guidance
+- morning briefing-like prioritization
+
+
+4.6 Why This Dataset Exists
+The base model is general-purpose.
+Your dataset teaches the model your app-specific behavior.
+
+Without the dataset:
+- the model may respond conversationally
+- the model may not produce strict planner JSON
+
+With the dataset:
+- the model is guided toward ZeroType-style intent extraction
+
+
+5. DATABASE STRUCTURE
+
+5.1 Tasks Table
+Columns:
+- `id`
+- `task`
+- `deadline`
+- `deadline_dt`
+- `category`
+- `done`
+- `created_at`
+
+Meaning of important task fields:
+- `task`: the task title
+- `deadline`: human-readable deadline text
+- `deadline_dt`: parsed ISO datetime for sorting/filtering
+- `category`: academic, personal, reminder, etc.
+- `done`: whether task is completed
+
+
+5.2 Notes Table
+Columns:
+- `id`
+- `note`
+- `created_at`
+
+
+6. KEY LOGIC USED IN THE APP
+
+6.1 Deadline normalization
+Why used:
+- users speak deadlines in many different formats
+- code normalizes them into cleaner planner-friendly text
+
+
+6.2 Conflict detection
+Why used:
+- two tasks can exist at the same time
+- the app should not break
+- instead, it stores both and warns the user
+
+
+6.3 Filters
+Used for:
+- today
+- tomorrow
+- this week
+- academic
+- reminders
+- completed
+- notes
+
+Why important:
+- planners are useful only if data can be surfaced in practical views
+
+
+6.4 Suggestion logic
+Why used:
+- to answer questions like:
+  `What should I focus on next?`
+
+Why important:
+- makes the product feel assistant-like, not just storage-based
+
+
+6.5 Morning briefing
+Why used:
+- gives the user a natural starting point
+- makes the planner feel proactive
+
+
+7. WHY THE FALLBACK PARSER EXISTS
+The large model path is powerful but heavy.
+
+Fallback parser exists because:
+- live demos must be fast
+- laptop hardware is limited
+- reliability matters more than forcing full model inference live
+
+Why this is a strength:
+- it shows graceful degradation
+- the system remains usable even under resource constraints
+
+Strong explanation:
+We separated the reliable live planner experience from the heavier scalable ML layer.
+
+
+8. WHAT YOU SHOULD SAY ABOUT THE ML PIPELINE
+We built a custom dataset of planner commands and structured outputs, fine-tuned a LoRA adapter on Qwen 2.5 3B in Colab, and integrated that adapter into the ZeroType architecture. For the live demo we use the fast local planner path so the product stays reliable on low-resource hardware.
+
+
+9. WHAT YOU SHOULD SAY ABOUT THE LIVE DEMO
+The live demo is optimized for:
+- speed
+- reliability
+- clarity
+
+That is why it uses:
+- local planner backend
+- SQLite
+- browser voice input plus typed fallback
+- visible planner dashboard
+
+
+10. SIMPLE SUMMARY TO MEMORIZE
+Frontend:
+- Flask-served web UI
+
+Storage:
+- SQLite local database
+
+Planner logic:
+- Python backend in `pipeline.py`
+
+ML:
+- Qwen 2.5 3B + LoRA adapter trained in Colab
+
+Dataset:
+- JSONL with `input` and `output`
+
+Live demo strategy:
+- fallback parser for speed and reliability
+
+
+11. STRONG FINAL TECH LINE
+ZeroType combines lightweight local product engineering with a custom-trained intent layer so that the planner is both practical today and extensible tomorrow.

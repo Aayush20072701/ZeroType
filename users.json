@@ -1,0 +1,22 @@
+{
+  "demo@zerotype.ai": {
+    "name": "Demo User",
+    "password_hash": "51459c23ca91ebce271449dd8b5c26751c99039c2ae4c628067898ca0e104039"
+  },
+  "aayushd937@gmail.com": {
+    "name": "Aayush Dhawan",
+    "password_hash": "16d8df4144b57f5718670e0fdc9ff9ca203ae05bd2c59dd5cf57a1f48690bd71"
+  },
+  "aayushd9370@gmail.com": {
+    "name": "AAYUSH",
+    "password_hash": "16d8df4144b57f5718670e0fdc9ff9ca203ae05bd2c59dd5cf57a1f48690bd71"
+  },
+  "user1@test.com": {
+    "name": "User One",
+    "password_hash": "5b11618c2e44027877d0cd0921ed166b9f176f50587fc91e7534dd2946db77d6"
+  },
+  "user2@test.com": {
+    "name": "User Two",
+    "password_hash": "35224d0d3465d74e855f8d69a136e79c744ea35a675d3393360a327cbf6359a2"
+  }
+}

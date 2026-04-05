@@ -1,0 +1,219 @@
+{"input": "Add task Call mom by 6 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Call mom\", \"deadline\": \"6 PM\", \"category\": \"personal\"}"}
+{"input": "List all my tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"all\"}"}
+{"input": "Put submit os assignment on my planner for tomorrow evening", "output": "{\"intent\": \"add_task\", \"task\": \"Submit OS assignment\", \"deadline\": \"tomorrow evening\", \"category\": \"academic\"}"}
+{"input": "Add task Join robotics club meeting by Wednesday 5 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Join robotics club meeting\", \"deadline\": \"Wednesday 5 PM\", \"category\": \"schedule\"}"}
+{"input": "Show me what I have tomorrow", "output": "{\"intent\": \"view_tasks\", \"filter\": \"tomorrow\"}"}
+{"input": "Save this note: Submit fee receipt to office", "output": "{\"intent\": \"add_note\", \"note\": \"Submit fee receipt to office\"}"}
+{"input": "Remind me at 10 minutes before class to class starting soon", "output": "{\"intent\": \"set_reminder\", \"message\": \"Class starting soon\", \"time\": \"10 minutes before class\"}"}
+{"input": "Mark complete OS assignment", "output": "{\"intent\": \"mark_complete\", \"task\": \"OS assignment\"}"}
+{"input": "Add note Meet faculty mentor after class", "output": "{\"intent\": \"add_note\", \"note\": \"Meet faculty mentor after class\"}"}
+{"input": "Put complete ui mockup on my planner for Thursday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete UI mockup\", \"deadline\": \"Thursday\", \"category\": \"academic\"}"}
+{"input": "I finished Submit ML report", "output": "{\"intent\": \"mark_complete\", \"task\": \"Submit ML report\"}"}
+{"input": "Note - Submit fee receipt to office", "output": "{\"intent\": \"add_note\", \"note\": \"Submit fee receipt to office\"}"}
+{"input": "Put study for os exam on my planner for Sunday 9 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Study for OS exam\", \"deadline\": \"Sunday 9 PM\", \"category\": \"academic\"}"}
+{"input": "Schedule practice presentation for tomorrow 7 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Practice presentation\", \"deadline\": \"tomorrow 7 PM\", \"category\": \"academic\"}"}
+{"input": "Show all pending tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"all\"}"}
+{"input": "Mark complete quiz preparation", "output": "{\"intent\": \"mark_complete\", \"task\": \"quiz preparation\"}"}
+{"input": "Remind me to team sync meeting by today 3 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Team sync meeting\", \"deadline\": \"today 3 PM\", \"category\": \"schedule\"}"}
+{"input": "What is due soon?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"urgent\"}"}
+{"input": "Quick note - Carry charger for hackathon", "output": "{\"intent\": \"add_note\", \"note\": \"Carry charger for hackathon\"}"}
+{"input": "Set a reminder for 8 AM to take attendance", "output": "{\"intent\": \"set_reminder\", \"message\": \"Take attendance\", \"time\": \"8 AM\"}"}
+{"input": "Check off database mini project", "output": "{\"intent\": \"mark_complete\", \"task\": \"database mini project\"}"}
+{"input": "Note - Professor said exam will focus on chapter 5", "output": "{\"intent\": \"add_note\", \"note\": \"Professor said exam will focus on chapter 5\"}"}
+{"input": "Remind me to meal prep by Sunday afternoon", "output": "{\"intent\": \"add_task\", \"task\": \"Meal prep\", \"deadline\": \"Sunday afternoon\", \"category\": \"personal\"}"}
+{"input": "List urgent deadlines", "output": "{\"intent\": \"view_tasks\", \"filter\": \"urgent\"}"}
+{"input": "Done with presentation practice", "output": "{\"intent\": \"mark_complete\", \"task\": \"presentation practice\"}"}
+{"input": "Set a reminder for tomorrow 6 AM to leave for the venue", "output": "{\"intent\": \"set_reminder\", \"message\": \"Leave for the venue\", \"time\": \"tomorrow 6 AM\"}"}
+{"input": "Put pay mess fee on my planner for Saturday morning", "output": "{\"intent\": \"add_task\", \"task\": \"Pay mess fee\", \"deadline\": \"Saturday morning\", \"category\": \"personal\"}"}
+{"input": "Save this note: Meet faculty mentor after class", "output": "{\"intent\": \"add_note\", \"note\": \"Meet faculty mentor after class\"}"}
+{"input": "Quick note - Team decided final color palette is green and gold", "output": "{\"intent\": \"add_note\", \"note\": \"Team decided final color palette is green and gold\"}"}
+{"input": "Show only my study tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"academic\"}"}
+{"input": "Tasks: [Internship form - tonight], [DSA revision - tomorrow], [Laundry - Sunday]. What should I focus on?", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Finish the internship form first because it expires tonight and unlocks everything else.\"}"}
+{"input": "Remind me to submit python project by Friday midnight", "output": "{\"intent\": \"add_task\", \"task\": \"Submit Python project\", \"deadline\": \"Friday midnight\", \"category\": \"academic\"}"}
+{"input": "Schedule revise notes for lecture for tomorrow", "output": "{\"intent\": \"add_task\", \"task\": \"Revise notes for lecture\", \"deadline\": \"tomorrow\", \"category\": \"academic\"}"}
+{"input": "Tasks: [Lab report - tomorrow 8AM URGENT], [Buy groceries - evening], [Call mom - 6PM]. What's next?", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Finish the lab report first because tomorrow morning is the tightest deadline.\"}"}
+{"input": "I need to complete lab report by Monday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete lab report\", \"deadline\": \"Monday\", \"category\": \"academic\"}"}
+{"input": "Delete task study session Sunday", "output": "{\"intent\": \"delete_task\", \"task\": \"study session Sunday\"}"}
+{"input": "What are my tasks for today?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"today\"}"}
+{"input": "I need to study for os exam by Sunday 9 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Study for OS exam\", \"deadline\": \"Sunday 9 PM\", \"category\": \"academic\"}"}
+{"input": "Create a reminder: Class starting soon at 10 minutes before class", "output": "{\"intent\": \"set_reminder\", \"message\": \"Class starting soon\", \"time\": \"10 minutes before class\"}"}
+{"input": "Show me this week's tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"this_week\"}"}
+{"input": "I finished Team sync meeting", "output": "{\"intent\": \"mark_complete\", \"task\": \"Team sync meeting\"}"}
+{"input": "Add task Complete lab report by Monday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete lab report\", \"deadline\": \"Monday\", \"category\": \"academic\"}"}
+{"input": "Set a reminder for 7 PM to call project teammate", "output": "{\"intent\": \"set_reminder\", \"message\": \"Call project teammate\", \"time\": \"7 PM\"}"}
+{"input": "Add task Buy groceries by this evening", "output": "{\"intent\": \"add_task\", \"task\": \"Buy groceries\", \"deadline\": \"this evening\", \"category\": \"personal\"}"}
+{"input": "I need to complete ui mockup by Thursday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete UI mockup\", \"deadline\": \"Thursday\", \"category\": \"academic\"}"}
+{"input": "Set a reminder for 4 PM to join the lab", "output": "{\"intent\": \"set_reminder\", \"message\": \"Join the lab\", \"time\": \"4 PM\"}"}
+{"input": "List today's tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"today\"}"}
+{"input": "Put join robotics club meeting on my planner for Wednesday 5 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Join robotics club meeting\", \"deadline\": \"Wednesday 5 PM\", \"category\": \"schedule\"}"}
+{"input": "Put submit ml report on my planner for Friday 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Submit ML report\", \"deadline\": \"Friday 11 PM\", \"category\": \"academic\"}"}
+{"input": "Remind me at 4 PM to join the lab", "output": "{\"intent\": \"set_reminder\", \"message\": \"Join the lab\", \"time\": \"4 PM\"}"}
+{"input": "Show me urgent tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"urgent\"}"}
+{"input": "I need to review pull requests by noon", "output": "{\"intent\": \"add_task\", \"task\": \"Review pull requests\", \"deadline\": \"noon\", \"category\": \"academic\"}"}
+{"input": "Add task Submit OS assignment by tomorrow evening", "output": "{\"intent\": \"add_task\", \"task\": \"Submit OS assignment\", \"deadline\": \"tomorrow evening\", \"category\": \"academic\"}"}
+{"input": "Check off lab report", "output": "{\"intent\": \"mark_complete\", \"task\": \"lab report\"}"}
+{"input": "Add task Submit Python project by Friday midnight", "output": "{\"intent\": \"add_task\", \"task\": \"Submit Python project\", \"deadline\": \"Friday midnight\", \"category\": \"academic\"}"}
+{"input": "Schedule submit ml report for Friday 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Submit ML report\", \"deadline\": \"Friday 11 PM\", \"category\": \"academic\"}"}
+{"input": "Add task Prepare for mid sem by next Wednesday", "output": "{\"intent\": \"add_task\", \"task\": \"Prepare for mid sem\", \"deadline\": \"next Wednesday\", \"category\": \"academic\"}"}
+{"input": "I need to revise notes for lecture by tomorrow", "output": "{\"intent\": \"add_task\", \"task\": \"Revise notes for lecture\", \"deadline\": \"tomorrow\", \"category\": \"academic\"}"}
+{"input": "What needs attention first?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"urgent\"}"}
+{"input": "Remove Buy groceries", "output": "{\"intent\": \"delete_task\", \"task\": \"Buy groceries\"}"}
+{"input": "I finished meal prep", "output": "{\"intent\": \"mark_complete\", \"task\": \"meal prep\"}"}
+{"input": "Note - Team decided final color palette is green and gold", "output": "{\"intent\": \"add_note\", \"note\": \"Team decided final color palette is green and gold\"}"}
+{"input": "Put book train tickets on my planner for tonight", "output": "{\"intent\": \"add_task\", \"task\": \"Book train tickets\", \"deadline\": \"tonight\", \"category\": \"personal\"}"}
+{"input": "Quick note - Submit fee receipt to office", "output": "{\"intent\": \"add_note\", \"note\": \"Submit fee receipt to office\"}"}
+{"input": "I need to submit ml report by Friday 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Submit ML report\", \"deadline\": \"Friday 11 PM\", \"category\": \"academic\"}"}
+{"input": "Mark complete database mini project", "output": "{\"intent\": \"mark_complete\", \"task\": \"database mini project\"}"}
+{"input": "I need a reminder for drink water at every evening", "output": "{\"intent\": \"set_reminder\", \"message\": \"Drink water\", \"time\": \"every evening\"}"}
+{"input": "Remind me to pay mess fee by Saturday morning", "output": "{\"intent\": \"add_task\", \"task\": \"Pay mess fee\", \"deadline\": \"Saturday morning\", \"category\": \"personal\"}"}
+{"input": "Schedule book train tickets for tonight", "output": "{\"intent\": \"add_task\", \"task\": \"Book train tickets\", \"deadline\": \"tonight\", \"category\": \"personal\"}"}
+{"input": "Mark complete presentation practice", "output": "{\"intent\": \"mark_complete\", \"task\": \"presentation practice\"}"}
+{"input": "Done with meal prep", "output": "{\"intent\": \"mark_complete\", \"task\": \"meal prep\"}"}
+{"input": "I need to call mom by 6 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Call mom\", \"deadline\": \"6 PM\", \"category\": \"personal\"}"}
+{"input": "Show me everything I have pending", "output": "{\"intent\": \"view_tasks\", \"filter\": \"all\"}"}
+{"input": "I need a reminder for class starting soon at 10 minutes before class", "output": "{\"intent\": \"set_reminder\", \"message\": \"Class starting soon\", \"time\": \"10 minutes before class\"}"}
+{"input": "I need to practice presentation by tomorrow 7 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Practice presentation\", \"deadline\": \"tomorrow 7 PM\", \"category\": \"academic\"}"}
+{"input": "Schedule sleep for tonight 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Sleep\", \"deadline\": \"tonight 11 PM\", \"category\": \"personal\"}"}
+{"input": "Schedule complete lab report for Monday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete lab report\", \"deadline\": \"Monday\", \"category\": \"academic\"}"}
+{"input": "Put practice presentation on my planner for tomorrow 7 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Practice presentation\", \"deadline\": \"tomorrow 7 PM\", \"category\": \"academic\"}"}
+{"input": "Set a reminder for every evening to drink water", "output": "{\"intent\": \"set_reminder\", \"message\": \"Drink water\", \"time\": \"every evening\"}"}
+{"input": "Put submit python project on my planner for Friday midnight", "output": "{\"intent\": \"add_task\", \"task\": \"Submit Python project\", \"deadline\": \"Friday midnight\", \"category\": \"academic\"}"}
+{"input": "Schedule buy groceries for this evening", "output": "{\"intent\": \"add_task\", \"task\": \"Buy groceries\", \"deadline\": \"this evening\", \"category\": \"personal\"}"}
+{"input": "Add task Submit ML report by Friday 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Submit ML report\", \"deadline\": \"Friday 11 PM\", \"category\": \"academic\"}"}
+{"input": "Create a reminder: Join the lab at 4 PM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Join the lab\", \"time\": \"4 PM\"}"}
+{"input": "Add note Remember to print poster by evening", "output": "{\"intent\": \"add_note\", \"note\": \"Remember to print poster by evening\"}"}
+{"input": "Add note Submit fee receipt to office", "output": "{\"intent\": \"add_note\", \"note\": \"Submit fee receipt to office\"}"}
+{"input": "I need to sleep by tonight 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Sleep\", \"deadline\": \"tonight 11 PM\", \"category\": \"personal\"}"}
+{"input": "Remove Call mom", "output": "{\"intent\": \"delete_task\", \"task\": \"Call mom\"}"}
+{"input": "Give me my morning briefing", "output": "{\"intent\": \"morning_briefing\"}"}
+{"input": "I need to pay mess fee by Saturday morning", "output": "{\"intent\": \"add_task\", \"task\": \"Pay mess fee\", \"deadline\": \"Saturday morning\", \"category\": \"personal\"}"}
+{"input": "Put buy groceries on my planner for this evening", "output": "{\"intent\": \"add_task\", \"task\": \"Buy groceries\", \"deadline\": \"this evening\", \"category\": \"personal\"}"}
+{"input": "Set a reminder for 10 minutes before class to class starting soon", "output": "{\"intent\": \"set_reminder\", \"message\": \"Class starting soon\", \"time\": \"10 minutes before class\"}"}
+{"input": "Delete the reminder for Buy groceries", "output": "{\"intent\": \"delete_task\", \"task\": \"Buy groceries\"}"}
+{"input": "What's left this week?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"this_week\"}"}
+{"input": "Quick note - Professor said exam will focus on chapter 5", "output": "{\"intent\": \"add_note\", \"note\": \"Professor said exam will focus on chapter 5\"}"}
+{"input": "What is due tomorrow?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"tomorrow\"}"}
+{"input": "Add note Team decided final color palette is green and gold", "output": "{\"intent\": \"add_note\", \"note\": \"Team decided final color palette is green and gold\"}"}
+{"input": "Tasks: [Submit Python project - Friday midnight], [Team meeting - 2PM today], [OS assignment - Thursday]. What should I focus on?", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Attend the team meeting, then move straight into the Python project because the Friday deadline is close.\"}"}
+{"input": "I need to buy groceries by this evening", "output": "{\"intent\": \"add_task\", \"task\": \"Buy groceries\", \"deadline\": \"this evening\", \"category\": \"personal\"}"}
+{"input": "I finished OS assignment", "output": "{\"intent\": \"mark_complete\", \"task\": \"OS assignment\"}"}
+{"input": "Delete the reminder for study session Sunday", "output": "{\"intent\": \"delete_task\", \"task\": \"study session Sunday\"}"}
+{"input": "What are my tasks for tomorrow?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"tomorrow\"}"}
+{"input": "Schedule call mom for 6 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Call mom\", \"deadline\": \"6 PM\", \"category\": \"personal\"}"}
+{"input": "Cancel robotics club meeting", "output": "{\"intent\": \"delete_task\", \"task\": \"robotics club meeting\"}"}
+{"input": "Delete the reminder for robotics club meeting", "output": "{\"intent\": \"delete_task\", \"task\": \"robotics club meeting\"}"}
+{"input": "Remind me to practice presentation by tomorrow 7 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Practice presentation\", \"deadline\": \"tomorrow 7 PM\", \"category\": \"academic\"}"}
+{"input": "Mark complete Submit ML report", "output": "{\"intent\": \"mark_complete\", \"task\": \"Submit ML report\"}"}
+{"input": "Note - Remember to print poster by evening", "output": "{\"intent\": \"add_note\", \"note\": \"Remember to print poster by evening\"}"}
+{"input": "Done with OS assignment", "output": "{\"intent\": \"mark_complete\", \"task\": \"OS assignment\"}"}
+{"input": "Delete task mess fee reminder", "output": "{\"intent\": \"delete_task\", \"task\": \"mess fee reminder\"}"}
+{"input": "Done with database mini project", "output": "{\"intent\": \"mark_complete\", \"task\": \"database mini project\"}"}
+{"input": "Put prepare for mid sem on my planner for next Wednesday", "output": "{\"intent\": \"add_task\", \"task\": \"Prepare for mid sem\", \"deadline\": \"next Wednesday\", \"category\": \"academic\"}"}
+{"input": "Mark complete meal prep", "output": "{\"intent\": \"mark_complete\", \"task\": \"meal prep\"}"}
+{"input": "List everything due this week", "output": "{\"intent\": \"view_tasks\", \"filter\": \"this_week\"}"}
+{"input": "I need a reminder for join the lab at 4 PM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Join the lab\", \"time\": \"4 PM\"}"}
+{"input": "Add note Bring laptop to lab tomorrow", "output": "{\"intent\": \"add_note\", \"note\": \"Bring laptop to lab tomorrow\"}"}
+{"input": "Delete task robotics club meeting", "output": "{\"intent\": \"delete_task\", \"task\": \"robotics club meeting\"}"}
+{"input": "Mark complete lab report", "output": "{\"intent\": \"mark_complete\", \"task\": \"lab report\"}"}
+{"input": "Add task Meal prep by Sunday afternoon", "output": "{\"intent\": \"add_task\", \"task\": \"Meal prep\", \"deadline\": \"Sunday afternoon\", \"category\": \"personal\"}"}
+{"input": "Morning briefing", "output": "{\"intent\": \"morning_briefing\"}"}
+{"input": "Tasks: [Hackathon PPT - Friday 4PM], [Poster print - Friday noon], [Club meeting - Friday 6PM]. What should I focus on next?", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Print the poster before noon, then move to the PPT because both are time-sensitive today.\"}"}
+{"input": "Remind me to call mom by 6 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Call mom\", \"deadline\": \"6 PM\", \"category\": \"personal\"}"}
+{"input": "Remind me to review pull requests by noon", "output": "{\"intent\": \"add_task\", \"task\": \"Review pull requests\", \"deadline\": \"noon\", \"category\": \"academic\"}"}
+{"input": "Done with Submit ML report", "output": "{\"intent\": \"mark_complete\", \"task\": \"Submit ML report\"}"}
+{"input": "Create a reminder: Take attendance at 8 AM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Take attendance\", \"time\": \"8 AM\"}"}
+{"input": "Check off OS assignment", "output": "{\"intent\": \"mark_complete\", \"task\": \"OS assignment\"}"}
+{"input": "Delete the reminder for mess fee reminder", "output": "{\"intent\": \"delete_task\", \"task\": \"mess fee reminder\"}"}
+{"input": "Add task Book train tickets by tonight", "output": "{\"intent\": \"add_task\", \"task\": \"Book train tickets\", \"deadline\": \"tonight\", \"category\": \"personal\"}"}
+{"input": "I finished lab report", "output": "{\"intent\": \"mark_complete\", \"task\": \"lab report\"}"}
+{"input": "Schedule submit python project for Friday midnight", "output": "{\"intent\": \"add_task\", \"task\": \"Submit Python project\", \"deadline\": \"Friday midnight\", \"category\": \"academic\"}"}
+{"input": "Tasks: [Submit ML report - Friday 11PM URGENT], [Team sync - today 3PM], [Study OS - Monday 9PM]. What should I focus on?", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Submit ML report first because it is your nearest academic deadline.\"}"}
+{"input": "What is my morning plan?", "output": "{\"intent\": \"morning_briefing\"}"}
+{"input": "Remind me to sleep by tonight 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Sleep\", \"deadline\": \"tonight 11 PM\", \"category\": \"personal\"}"}
+{"input": "Note - Project demo is in room 204", "output": "{\"intent\": \"add_note\", \"note\": \"Project demo is in room 204\"}"}
+{"input": "Show me what I have today", "output": "{\"intent\": \"view_tasks\", \"filter\": \"today\"}"}
+{"input": "Check off Submit ML report", "output": "{\"intent\": \"mark_complete\", \"task\": \"Submit ML report\"}"}
+{"input": "Quick note - Project demo is in room 204", "output": "{\"intent\": \"add_note\", \"note\": \"Project demo is in room 204\"}"}
+{"input": "Quick note - Bring laptop to lab tomorrow", "output": "{\"intent\": \"add_note\", \"note\": \"Bring laptop to lab tomorrow\"}"}
+{"input": "Put review pull requests on my planner for noon", "output": "{\"intent\": \"add_task\", \"task\": \"Review pull requests\", \"deadline\": \"noon\", \"category\": \"academic\"}"}
+{"input": "Remind me to prepare for mid sem by next Wednesday", "output": "{\"intent\": \"add_task\", \"task\": \"Prepare for mid sem\", \"deadline\": \"next Wednesday\", \"category\": \"academic\"}"}
+{"input": "Delete task Buy groceries", "output": "{\"intent\": \"delete_task\", \"task\": \"Buy groceries\"}"}
+{"input": "What's on my schedule today?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"today\"}"}
+{"input": "Add task Pay mess fee by Saturday morning", "output": "{\"intent\": \"add_task\", \"task\": \"Pay mess fee\", \"deadline\": \"Saturday morning\", \"category\": \"personal\"}"}
+{"input": "Create a reminder: Leave for the venue at tomorrow 6 AM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Leave for the venue\", \"time\": \"tomorrow 6 AM\"}"}
+{"input": "Cancel mess fee reminder", "output": "{\"intent\": \"delete_task\", \"task\": \"mess fee reminder\"}"}
+{"input": "Put complete lab report on my planner for Monday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete lab report\", \"deadline\": \"Monday\", \"category\": \"academic\"}"}
+{"input": "Schedule pay mess fee for Saturday morning", "output": "{\"intent\": \"add_task\", \"task\": \"Pay mess fee\", \"deadline\": \"Saturday morning\", \"category\": \"personal\"}"}
+{"input": "I need a reminder for take attendance at 8 AM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Take attendance\", \"time\": \"8 AM\"}"}
+{"input": "I finished quiz preparation", "output": "{\"intent\": \"mark_complete\", \"task\": \"quiz preparation\"}"}
+{"input": "Put meal prep on my planner for Sunday afternoon", "output": "{\"intent\": \"add_task\", \"task\": \"Meal prep\", \"deadline\": \"Sunday afternoon\", \"category\": \"personal\"}"}
+{"input": "Remove study session Sunday", "output": "{\"intent\": \"delete_task\", \"task\": \"study session Sunday\"}"}
+{"input": "What academic work is pending?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"academic\"}"}
+{"input": "Save this note: Remember to print poster by evening", "output": "{\"intent\": \"add_note\", \"note\": \"Remember to print poster by evening\"}"}
+{"input": "Tasks: [Quiz on data structures - Tuesday], [Review notes - tomorrow], [Meal prep - Sunday]. Morning briefing.", "output": "{\"intent\": \"suggest\", \"suggestion\": \"Good morning! Start by reviewing your notes so the quiz preparation feels lighter tomorrow.\"}"}
+{"input": "Mark complete Team sync meeting", "output": "{\"intent\": \"mark_complete\", \"task\": \"Team sync meeting\"}"}
+{"input": "Schedule complete ui mockup for Thursday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete UI mockup\", \"deadline\": \"Thursday\", \"category\": \"academic\"}"}
+{"input": "Schedule prepare for mid sem for next Wednesday", "output": "{\"intent\": \"add_task\", \"task\": \"Prepare for mid sem\", \"deadline\": \"next Wednesday\", \"category\": \"academic\"}"}
+{"input": "Schedule meal prep for Sunday afternoon", "output": "{\"intent\": \"add_task\", \"task\": \"Meal prep\", \"deadline\": \"Sunday afternoon\", \"category\": \"personal\"}"}
+{"input": "Schedule review pull requests for noon", "output": "{\"intent\": \"add_task\", \"task\": \"Review pull requests\", \"deadline\": \"noon\", \"category\": \"academic\"}"}
+{"input": "Add task Finish database mini project by next Monday 10 AM", "output": "{\"intent\": \"add_task\", \"task\": \"Finish database mini project\", \"deadline\": \"next Monday 10 AM\", \"category\": \"academic\"}"}
+{"input": "Put finish database mini project on my planner for next Monday 10 AM", "output": "{\"intent\": \"add_task\", \"task\": \"Finish database mini project\", \"deadline\": \"next Monday 10 AM\", \"category\": \"academic\"}"}
+{"input": "Remind me to complete ui mockup by Thursday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete UI mockup\", \"deadline\": \"Thursday\", \"category\": \"academic\"}"}
+{"input": "Schedule finish database mini project for next Monday 10 AM", "output": "{\"intent\": \"add_task\", \"task\": \"Finish database mini project\", \"deadline\": \"next Monday 10 AM\", \"category\": \"academic\"}"}
+{"input": "Cancel Call mom", "output": "{\"intent\": \"delete_task\", \"task\": \"Call mom\"}"}
+{"input": "List all academic tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"academic\"}"}
+{"input": "Quick note - Remember to print poster by evening", "output": "{\"intent\": \"add_note\", \"note\": \"Remember to print poster by evening\"}"}
+{"input": "Note - Carry charger for hackathon", "output": "{\"intent\": \"add_note\", \"note\": \"Carry charger for hackathon\"}"}
+{"input": "Add task Study for OS exam by Sunday 9 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Study for OS exam\", \"deadline\": \"Sunday 9 PM\", \"category\": \"academic\"}"}
+{"input": "Create a reminder: Call project teammate at 7 PM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Call project teammate\", \"time\": \"7 PM\"}"}
+{"input": "Note - Bring laptop to lab tomorrow", "output": "{\"intent\": \"add_note\", \"note\": \"Bring laptop to lab tomorrow\"}"}
+{"input": "Put revise notes for lecture on my planner for tomorrow", "output": "{\"intent\": \"add_task\", \"task\": \"Revise notes for lecture\", \"deadline\": \"tomorrow\", \"category\": \"academic\"}"}
+{"input": "Schedule quiz on data structures for next Tuesday", "output": "{\"intent\": \"add_task\", \"task\": \"Quiz on data structures\", \"deadline\": \"next Tuesday\", \"category\": \"academic\"}"}
+{"input": "Remove mess fee reminder", "output": "{\"intent\": \"delete_task\", \"task\": \"mess fee reminder\"}"}
+{"input": "Save this note: Project demo is in room 204", "output": "{\"intent\": \"add_note\", \"note\": \"Project demo is in room 204\"}"}
+{"input": "I need to prepare for mid sem by next Wednesday", "output": "{\"intent\": \"add_task\", \"task\": \"Prepare for mid sem\", \"deadline\": \"next Wednesday\", \"category\": \"academic\"}"}
+{"input": "Put call mom on my planner for 6 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Call mom\", \"deadline\": \"6 PM\", \"category\": \"personal\"}"}
+{"input": "Check off meal prep", "output": "{\"intent\": \"mark_complete\", \"task\": \"meal prep\"}"}
+{"input": "I need to finish database mini project by next Monday 10 AM", "output": "{\"intent\": \"add_task\", \"task\": \"Finish database mini project\", \"deadline\": \"next Monday 10 AM\", \"category\": \"academic\"}"}
+{"input": "Cancel Buy groceries", "output": "{\"intent\": \"delete_task\", \"task\": \"Buy groceries\"}"}
+{"input": "Delete task Call mom", "output": "{\"intent\": \"delete_task\", \"task\": \"Call mom\"}"}
+{"input": "Add task Practice presentation by tomorrow 7 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Practice presentation\", \"deadline\": \"tomorrow 7 PM\", \"category\": \"academic\"}"}
+{"input": "Done with quiz preparation", "output": "{\"intent\": \"mark_complete\", \"task\": \"quiz preparation\"}"}
+{"input": "Add task Team sync meeting by today 3 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Team sync meeting\", \"deadline\": \"today 3 PM\", \"category\": \"schedule\"}"}
+{"input": "Remind me to book train tickets by tonight", "output": "{\"intent\": \"add_task\", \"task\": \"Book train tickets\", \"deadline\": \"tonight\", \"category\": \"personal\"}"}
+{"input": "Remind me to buy groceries by this evening", "output": "{\"intent\": \"add_task\", \"task\": \"Buy groceries\", \"deadline\": \"this evening\", \"category\": \"personal\"}"}
+{"input": "Done with Team sync meeting", "output": "{\"intent\": \"mark_complete\", \"task\": \"Team sync meeting\"}"}
+{"input": "Show me my academic deadlines", "output": "{\"intent\": \"view_tasks\", \"filter\": \"academic\"}"}
+{"input": "Add note Project demo is in room 204", "output": "{\"intent\": \"add_note\", \"note\": \"Project demo is in room 204\"}"}
+{"input": "Remind me to complete lab report by Monday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete lab report\", \"deadline\": \"Monday\", \"category\": \"academic\"}"}
+{"input": "I need to meal prep by Sunday afternoon", "output": "{\"intent\": \"add_task\", \"task\": \"Meal prep\", \"deadline\": \"Sunday afternoon\", \"category\": \"personal\"}"}
+{"input": "Remind me at 7 PM to call project teammate", "output": "{\"intent\": \"set_reminder\", \"message\": \"Call project teammate\", \"time\": \"7 PM\"}"}
+{"input": "Schedule join robotics club meeting for Wednesday 5 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Join robotics club meeting\", \"deadline\": \"Wednesday 5 PM\", \"category\": \"schedule\"}"}
+{"input": "Remind me to finish database mini project by next Monday 10 AM", "output": "{\"intent\": \"add_task\", \"task\": \"Finish database mini project\", \"deadline\": \"next Monday 10 AM\", \"category\": \"academic\"}"}
+{"input": "Put team sync meeting on my planner for today 3 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Team sync meeting\", \"deadline\": \"today 3 PM\", \"category\": \"schedule\"}"}
+{"input": "I need to book train tickets by tonight", "output": "{\"intent\": \"add_task\", \"task\": \"Book train tickets\", \"deadline\": \"tonight\", \"category\": \"personal\"}"}
+{"input": "Remind me at tomorrow 6 AM to leave for the venue", "output": "{\"intent\": \"set_reminder\", \"message\": \"Leave for the venue\", \"time\": \"tomorrow 6 AM\"}"}
+{"input": "How does my day look this morning?", "output": "{\"intent\": \"morning_briefing\"}"}
+{"input": "Remind me to join robotics club meeting by Wednesday 5 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Join robotics club meeting\", \"deadline\": \"Wednesday 5 PM\", \"category\": \"schedule\"}"}
+{"input": "Save this note: Carry charger for hackathon", "output": "{\"intent\": \"add_note\", \"note\": \"Carry charger for hackathon\"}"}
+{"input": "I need a reminder for call project teammate at 7 PM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Call project teammate\", \"time\": \"7 PM\"}"}
+{"input": "Put sleep on my planner for tonight 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Sleep\", \"deadline\": \"tonight 11 PM\", \"category\": \"personal\"}"}
+{"input": "Remind me at 8 AM to take attendance", "output": "{\"intent\": \"set_reminder\", \"message\": \"Take attendance\", \"time\": \"8 AM\"}"}
+{"input": "I need to join robotics club meeting by Wednesday 5 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Join robotics club meeting\", \"deadline\": \"Wednesday 5 PM\", \"category\": \"schedule\"}"}
+{"input": "I need a reminder for leave for the venue at tomorrow 6 AM", "output": "{\"intent\": \"set_reminder\", \"message\": \"Leave for the venue\", \"time\": \"tomorrow 6 AM\"}"}
+{"input": "Add note Professor said exam will focus on chapter 5", "output": "{\"intent\": \"add_note\", \"note\": \"Professor said exam will focus on chapter 5\"}"}
+{"input": "Add task Complete UI mockup by Thursday", "output": "{\"intent\": \"add_task\", \"task\": \"Complete UI mockup\", \"deadline\": \"Thursday\", \"category\": \"academic\"}"}
+{"input": "Add note Carry charger for hackathon", "output": "{\"intent\": \"add_note\", \"note\": \"Carry charger for hackathon\"}"}
+{"input": "Remind me to submit ml report by Friday 11 PM", "output": "{\"intent\": \"add_task\", \"task\": \"Submit ML report\", \"deadline\": \"Friday 11 PM\", \"category\": \"academic\"}"}
+{"input": "Save this note: Team decided final color palette is green and gold", "output": "{\"intent\": \"add_note\", \"note\": \"Team decided final color palette is green and gold\"}"}
+{"input": "Remind me to revise notes for lecture by tomorrow", "output": "{\"intent\": \"add_task\", \"task\": \"Revise notes for lecture\", \"deadline\": \"tomorrow\", \"category\": \"academic\"}"}
+{"input": "I finished presentation practice", "output": "{\"intent\": \"mark_complete\", \"task\": \"presentation practice\"}"}
+{"input": "What do I still need to do?", "output": "{\"intent\": \"view_tasks\", \"filter\": \"all\"}"}
+{"input": "Remind me to quiz on data structures by next Tuesday", "output": "{\"intent\": \"add_task\", \"task\": \"Quiz on data structures\", \"deadline\": \"next Tuesday\", \"category\": \"academic\"}"}
+{"input": "List tomorrow's tasks", "output": "{\"intent\": \"view_tasks\", \"filter\": \"tomorrow\"}"}
+{"input": "Create a reminder: Drink water at every evening", "output": "{\"intent\": \"set_reminder\", \"message\": \"Drink water\", \"time\": \"every evening\"}"}
+{"input": "Save this note: Professor said exam will focus on chapter 5", "output": "{\"intent\": \"add_note\", \"note\": \"Professor said exam will focus on chapter 5\"}"}
+{"input": "Cancel study session Sunday", "output": "{\"intent\": \"delete_task\", \"task\": \"study session Sunday\"}"}
+{"input": "Save this note: Bring laptop to lab tomorrow", "output": "{\"intent\": \"add_note\", \"note\": \"Bring laptop to lab tomorrow\"}"}
+{"input": "Add task Review pull requests by noon", "output": "{\"intent\": \"add_task\", \"task\": \"Review pull requests\", \"deadline\": \"noon\", \"category\": \"academic\"}"}
+{"input": "Check off quiz preparation", "output": "{\"intent\": \"mark_complete\", \"task\": \"quiz preparation\"}"}

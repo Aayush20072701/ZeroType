@@ -1,0 +1,306 @@
+ZEROTYPE PRESENTATION BASICS
+============================
+
+1. ONE-LINE DESCRIPTION
+ZeroType is a student-first local planner that turns natural voice or typed commands into structured tasks, reminders, notes, and next-step suggestions.
+
+
+2. THE PROBLEM
+Students manage assignments, exams, labs, reminders, and notes across too many separate tools.
+
+Common student workflow today:
+- alarms app for reminders
+- notes app for rough thoughts
+- calendar for dates
+- to-do app for tasks
+
+Problems with that workflow:
+- app switching
+- manual organization
+- information gets scattered
+- students forget where they stored something
+- high mental load under pressure
+
+
+3. THE SOLUTION
+ZeroType reduces planning friction.
+
+Instead of manually deciding:
+- is this a note?
+- is this a reminder?
+- is this a task?
+- where should I store it?
+
+The user just says or types something naturally, and ZeroType structures it into planner actions.
+
+Example:
+"Submit ML report by Friday 11 PM"
+
+ZeroType turns that into:
+- task title
+- deadline
+- category
+- priority view
+
+
+4. WHAT MAKES ZEROTYPE DIFFERENT
+The value is not just storing information.
+The value is converting natural language into organized action.
+
+Strong line to remember:
+Notepad remembers what you wrote. ZeroType understands what you meant and turns it into a plan.
+
+Another strong line:
+We are not competing on storage. We are competing on reduced planning friction.
+
+
+5. CORE FEATURES
+- Add tasks from natural language
+- Add reminders from natural language
+- Save notes quickly
+- Filter by today, tomorrow, this week, academic, reminders
+- Mark tasks complete
+- See completed history
+- Morning briefing
+- Suggest what to focus on next
+- Detect conflicts when two tasks share the same time slot
+- Typed fallback for safe live demos
+
+
+6. WHO IT IS FOR
+Primary users:
+- college students
+- students managing assignments, labs, projects, exams
+
+Why students specifically:
+- they have frequent short-term deadlines
+- they often think in messy, natural language
+- they need speed more than complex manual planning
+
+
+7. HIGH-LEVEL WORKFLOW
+1. User speaks or types a command
+2. ZeroType extracts intent
+3. ZeroType stores structured planner data
+4. SQLite updates the planner state
+5. The UI shows tasks, notes, reminders, and priorities
+6. ZeroType gives a response, briefing, or suggestion
+
+
+8. TECH STACK EXPLANATION
+Flask:
+- lightweight Python web framework
+- used to serve the app and handle routes like command processing and dashboard data
+
+SQLite:
+- local file-based database
+- stores tasks and notes without needing a cloud backend
+
+Intent extraction:
+- converting natural language into structured meaning
+- example: "Mark complete submit ML report" becomes a structured completion action
+
+LoRA:
+- Low-Rank Adaptation
+- a lightweight fine-tuning method for large language models
+- only small adapter layers are trained instead of the full model
+
+Adapter:
+- the saved result of LoRA fine-tuning
+- contains the learned behavior without storing the entire base model again
+
+Fallback parser:
+- a rule-based local backup system
+- keeps the demo fast and reliable on low-resource hardware
+
+
+9. YOUR AI / ML STORY
+What you built:
+- custom training dataset for planner commands
+- intent examples for task creation, viewing, completion, notes, reminders
+- LoRA fine-tuning pipeline using Qwen 2.5 3B in Colab
+- saved adapter artifacts
+
+How to explain it:
+We generated a planner-specific dataset, fine-tuned a LoRA adapter on Qwen 2.5 3B in Colab, and designed the app so the intelligence layer can improve over time while the live planner remains reliable on low-resource hardware.
+
+Important honesty:
+- the live demo uses the fast local planner path for reliability
+- the trained adapter proves the ML pipeline you built
+
+
+10. WHY NOT JUST USE ALARM CLOCKS, STICKY NOTES, NOTES, GOOGLE CALENDAR, OR NOTION?
+
+A. ALARM CLOCK / PHONE REMINDERS
+What they do well:
+- simple alerts
+- good for one-time reminders
+
+What they do not do well:
+- no deeper task organization
+- no category awareness
+- no planner overview
+- no "what should I focus on next?"
+- no notes + tasks + reminders in one workflow
+
+Best answer:
+Alarms only notify. ZeroType helps organize, prioritize, and act.
+
+
+B. STICKY NOTES
+What they do well:
+- quick capture
+- low friction
+
+What they do not do well:
+- easy to lose
+- no structure
+- no filtering
+- no deadlines logic
+- no history
+- no smart prioritization
+
+Best answer:
+Sticky notes capture thoughts, but ZeroType turns those thoughts into a usable planner.
+
+
+C. NOTES APP / NOTEPAD
+What they do well:
+- store raw information
+- flexible writing space
+
+What they do not do well:
+- do not structure tasks automatically
+- no urgency sorting
+- no morning briefing
+- no conflict detection
+- no planner behavior
+
+Best answer:
+Notes apps store information. ZeroType converts information into organized action.
+
+
+D. GOOGLE CALENDAR
+What it does well:
+- time-based scheduling
+- calendar visualization
+- reminders
+
+What it does not do well for your use case:
+- manual entry is still required
+- user must decide structure themselves
+- not optimized for quick student-style natural task capture
+- weaker for mixed notes + tasks + priorities in one simple flow
+
+Best answer:
+Google Calendar is strong for scheduling, but ZeroType is optimized for fast natural-language planning and reduced mental load.
+
+
+E. GOOGLE KEEP / TO-DO APPS
+What they do well:
+- checklists
+- quick notes
+
+What they do not do well:
+- fragmented experience
+- weak natural-language task understanding in your custom student workflow
+- limited guidance on what to do next
+
+Best answer:
+Those tools store items. ZeroType acts like a student planner assistant.
+
+
+F. NOTION
+What it does well:
+- powerful workspace
+- databases, notes, docs
+
+What it does not do well for quick capture:
+- requires manual setup and organization
+- can feel heavy for fast deadline capture
+- not optimized around low-friction student planning
+
+Best answer:
+Notion is powerful, but ZeroType is faster for natural capture and immediate action.
+
+
+11. STRONGEST DIFFERENTIATORS
+- natural-language input
+- unified workflow
+- student-focused design
+- lower mental load
+- conflict-aware planner behavior
+- morning briefing and suggestion layer
+- local-first reliability
+- ML-backed intent pipeline
+
+
+12. IMPORTANT LANGUAGE TO USE
+Say:
+- student-first
+- local-first
+- reliable
+- low-friction
+- structured planning
+- natural-language workflow
+- reduced mental load
+- planner assistant
+- conflict-aware
+- scalable ML layer
+
+Avoid:
+- just a to-do app
+- simple notes app
+- basic reminder tool
+- it kind of works
+- we did not have time
+
+
+13. IF JUDGES ASK "WHY WILL PEOPLE USE THIS?"
+Best answer:
+People can use alarms, notes, and calendars separately, but that still leaves the burden of organization on the student. ZeroType reduces that burden by letting them use one natural workflow that captures, structures, stores, prioritizes, and surfaces tasks in one place.
+
+Short version:
+Other apps store information. ZeroType helps students convert messy thoughts into a plan.
+
+
+14. IF JUDGES ASK "WHERE IS THE AI?"
+Best answer:
+The AI layer is in the intent extraction pipeline. We created a custom dataset of planner commands, fine-tuned a LoRA adapter on Qwen 2.5 3B in Colab, and built the system so natural student commands can be turned into structured planner actions.
+
+
+15. IF JUDGES ASK "WHY NOT RUN THE FULL MODEL LIVE?"
+Best answer:
+We prioritized reliability on low-resource hardware. For a real student product, a fast and dependable experience matters more than forcing a heavy large model to run locally during the demo. So we separated the live planner experience from the scalable ML layer.
+
+
+16. IF JUDGES ASK "WHAT IS THE STRONGEST BENEFIT?"
+Best answer:
+Speed and clarity. Students can capture a deadline, reminder, or note in one sentence, and ZeroType immediately turns it into something structured and actionable.
+
+
+17. DEMO SCRIPT TO REMEMBER
+1. morning briefing
+2. add task submit ML report by Friday 11 PM
+3. remind me to join the lab at 4 PM
+4. add note project demo in room 204
+5. what are my tasks for Friday
+6. what should I focus on next
+7. add task send final PPT by Friday 11 PM
+8. mark complete submit ML report
+9. show filters for academic, reminders, completed, notes
+
+
+18. BEST CLOSING LINE
+ZeroType is not just a planner. It is a student workflow assistant that makes planning faster, more natural, and more reliable while staying practical on everyday hardware.
+
+
+19. THREE LINES WORTH MEMORIZING
+Line 1:
+Notepad remembers what you wrote. ZeroType understands what you meant and turns it into a plan.
+
+Line 2:
+We are not competing on storage. We are competing on reduced planning friction.
+
+Line 3:
+Other apps store information. ZeroType helps students convert messy thoughts into organized action.
